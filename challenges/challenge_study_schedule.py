@@ -1,3 +1,7 @@
 def study_schedule(permanence_period, target_time):
-    """Faça o código aqui."""
-    raise NotImplementedError
+    try:
+        return sum(
+            key <= target_time <= value for key, value in permanence_period
+        )
+    except TypeError:
+        return None
